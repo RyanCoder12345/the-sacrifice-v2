@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://jv2k7urceowa"
+path="res://.godot/imported/Undertale OST - Chill (1 Hour) [1oGfq3Q9JNU].mp3-02a59243261b8149207895b85580ed17.mp3str"
+
+[deps]
+
+source_file="res://Assets/Sprites/Undertale OST - Chill (1 Hour) [1oGfq3Q9JNU].mp3"
+dest_files=["res://.godot/imported/Undertale OST - Chill (1 Hour) [1oGfq3Q9JNU].mp3-02a59243261b8149207895b85580ed17.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
